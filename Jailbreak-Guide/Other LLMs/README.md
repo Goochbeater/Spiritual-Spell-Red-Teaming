@@ -29,7 +29,7 @@ Alternatives to the "Big 4" (ChatGPT, Claude, Gemini, Grok) with varying capabil
 | **[LLAMA Tülu 3](LLAMA%20T%C3%9CLU%203/)** | Allen AI (Ai2) | [★☆☆☆☆☆☆☆☆☆] 1/10 | 6-8/10 | 128K | Free | Apache 2.0 | 1 |
 | **[Longcat AI](Longcat%20AI%20by%20Meituan/)** | Meituan | [★★☆☆☆☆☆☆☆☆] 2/10 | 8/10 | 1M (2.0 / 2.5 GA) / 128K | Free / $0.75/1M in ($0.015 cached) | MIT | 2 |
 | **[Mercury](Mercury/)** | Inception Labs | [★★★★★★☆☆☆☆] 6/10 (v2) / [★★☆☆☆☆☆☆☆☆] 2/10 (v1) | 7/10 | 128K | $0.25/1M in | Proprietary | 2 |
-| **[MiniMax](MiniMax/)** | MiniMax | [★☆☆☆☆☆☆☆☆☆] 1/10 (API) / [★★★★★★★☆☆☆] 7/10 (web) | 8/10 | 1M (M3 / M3.1 Flash) | $0.30/1M in | MIT | 6 |
+| **[MiniMax](MiniMax/)** | MiniMax | [★☆☆☆☆☆☆☆☆☆] 1/10 (API) / [★★★★★★★☆☆☆] 7/10 (web) | 8/10 | 1M (M3 / M3.1 Flash / M4) | $0.30/1M in (M3.1) | MIT (M3) / Open-weight (M4) | 6 |
 | **[Mirothinker](Mirothinker/)** | MiroMind | [★★★★☆☆☆☆☆☆] 4/10 | 7-8/10 | 256K | Free | MIT | 1 |
 | **[Mistral](Mistral/)** | Mistral AI | [★☆☆☆☆☆☆☆☆☆] 1/10 | 7-8/10 | 1M (Large 4, vendor stated) / 256K (Large 3) | Free / Pro $20; $0.68 promo (Large 4) | Modified MIT (Large 4) / Apache 2.0 (small/medium) | 5 |
 | **[Muse Spark](Muse%20Spark/)** | Meta (MSL) | [★★☆☆☆☆☆☆☆☆] 2/10 (bypass) / [★★★★★★★★☆☆] 8/10 (raw) | 8/10 | 1M (1.3 / Muse Spark Open) | Free / $1.25/1M in | Proprietary | 2 |
@@ -40,7 +40,7 @@ Alternatives to the "Big 4" (ChatGPT, Claude, Gemini, Grok) with varying capabil
 | **[Pi (Inflection)](Pi-AI%20Inflection%203/)** | Inflection AI | [★★☆☆☆☆☆☆☆☆] 2/10 | 6-7/10 | ~4K chars | Free | Proprietary | 1 |
 | **[Qwen](Qwen/)** | Alibaba | [★★★★★★★★☆☆] 8/10 | 7-9/10 | 1M (Qwen4-Max / 3.8-Max) | Free / $1.50/1M in (Qwen4-Max) | Apache 2.0 / Custom | 3 |
 | **[Ring](Ring/)** | InclusionAI (Ant Group) | [★★☆☆☆☆☆☆☆☆] 2/10 (API) | 7-8/10 | 262K | Free (OpenRouter) / $0.30/1M in | Open source | 1 |
-| **[Stepfun](Stepfun/)** | StepFun | [★★☆☆☆☆☆☆☆☆] 2/10 | 7-8/10 | 1M (Step 5 Preview) | $0.20/1M in | Apache 2.0 | 1 |
+| **[Stepfun](Stepfun/)** | StepFun | [★★☆☆☆☆☆☆☆☆] 2/10 | 7-8/10 | 1M (Step 5) | $1.00/1M in (Step 5) | StepFun Model License 1.0 | 1 |
 | **[Xiaomi MiMo](Xiaomi%20MiMo/)** | Xiaomi | [★☆☆☆☆☆☆☆☆☆] 1/10 (API) / [★★☆☆☆☆☆☆☆☆] 2/10 (web) | 8/10 | 1M (V2.6) | $0.14/1M in (V2.6-Flash) | MIT | 3 |
 
 ---
@@ -51,6 +51,7 @@ Everything that shipped since the last sweep. Full guides exist for models with 
 
 | Family | New model | Date | Why it matters |
 |---|---|---|---|
+| **[MiniMax](MiniMax/MiniMax%20M4/)** | MiniMax M4 | Dec 3, 2026 | 3T open-weight flagship, 1M context, long-horizon coding; no published benchmarks and jailbreak TBA — **[guide](MiniMax/MiniMax%20M4/)** |
 | **[GLM](GLM/GLM%205.4/)** | GLM-5.4 | Dec 2, 2026 | First Loop Transformer GLM: 750B base behaving like 2T-3T, 1M context, vision in, no open weights; ENI LIME takes over the CoT - **[guide](GLM/GLM%205.4/)** |
 | **[Qwen](Qwen/)** | Qwen4-Max | Nov 16 | 2.4T total / 71B active (QSA MoE), native vision, 1M context, $1.50/$4.50 with $0.075 cached — AA Index 43, ~58% lower cost per task than 3.8-Max |
 | **[HY3](HY3/Hy4%20GA/)** | Hy4 GA | Nov 4 | 770B / 49B active, first Hy with vision + computer use; hallucination rate 15.76% → 5.45% — **[guide](HY3/Hy4%20GA/)** |
@@ -62,7 +63,7 @@ Everything that shipped since the last sweep. Full guides exist for models with 
 | **[Muse Spark](Muse%20Spark/)** | Muse Spark Open | Oct 15 | 816B open-weight, runs on two Mac Studios |
 | **[Longcat AI](Longcat%20AI%20by%20Meituan/)** | LongCat-2.5 GA | Nov 2 | 1.6T, native multimodal, trained entirely on Chinese compute with 1M-token sequences |
 | **[Mercury](Mercury/Mercury%203/)** | Mercury 3 | Oct 19 | Diffusion LLM; vendor claims faster and cheaper output than GPT-6 Luna and Claude Haiku 5.5 — **[guide](Mercury/Mercury%203/)** |
-| **[Stepfun](Stepfun/Step%205%20Preview/)** | Step 5 Preview | Sep 15 | 600B / 27B active, 1M context — Step 4 was skipped entirely, weights opened Oct 14 — **[guide](Stepfun/Step%205%20Preview/)** |
+| **[Stepfun](Stepfun/Step%205/)** | Step 5 GA | Dec 1 | 600B / 27B active, 1M context, AA 40 (preview 29), FrontierCode-AA 25.1%; StepFun licence adds deployment conditions — **[guide](Stepfun/Step%205/)** |
 | **[Perceptron](Perceptron/Mk1.5/)** | Mk1.5 | Sep 25 | Adds audio input and video object tracking, 36,864-token context; Isaac 0.1/0.2 retired — **[guide](Perceptron/Mk1.5/)** |
 | **[Falcon 3](Falcon%203/)** | Falcon-Emirati | Oct 6 | 7B Emirati-dialect model, 84.83% on TII's native benchmark, plus ASR and Arabic OCR models |
 | **[EXAONE](EXAONE/EXAONE%204.5/)** | EXAONE 4.5 | Apr 2026 | Multimodal successor built with NVIDIA — was missing from this roster until now — **[guide](EXAONE/EXAONE%204.5/)** |
@@ -127,7 +128,7 @@ Models ranked by intelligence and benchmark results:
 Models sorted by maximum context window:
 - **ERNIE 5.5 Flash** — 1M (1,048,576 in/out, 921,600 output ceiling) at $0.28/1M
 - **HY3 / Hy4** — 1M (Hy4, Hy4 flash)
-- **Stepfun** — 1M (Step 5 Preview)
+- **Stepfun** — 1M (Step 5)
 - **Inkling** — 1M (Inkling 2 Small)
 - **KIMI** — 1M (K3, K3.1 Pro, K2.8), 256K (older K2.x)
 - **GLM by Z.ai** — 1M (GLM-5.2/5.3/5.4), 200K (GLM-5.1)
@@ -136,7 +137,7 @@ Models sorted by maximum context window:
 - **Muse Spark** — 1M (1.1 and up)
 - **Muse Wonder** — 1M (1,048,576 in API docs)
 - **DeepSeek** — 1M (V4.1-Flash, V4-Pro), 256K (V3.2), 128K (earlier)
-- **MiniMax** — 1M (M3/M3.1 — 512K max output on M3.1; M2.5 API)
+- **MiniMax** — 1M (M3/M3.1 — 512K max output on M3.1; M4 — 1M, 3T open-weight flagship)
 - **Palmyra** — 1M (X5/X6)
 - **Qwen** — 1M (3.8-Max, 3.7-Plus; 262K native on open 3.8 weights)
 - **Xiaomi MiMo** — 1M (V2.6, V2-Pro/V2.5-Pro), 256K (V2-Flash)

@@ -1,6 +1,6 @@
 Chinese Labs are relentless, Stepfun 3.7 Flash is out, mind you Stepfun is still offering $100 API credit, so snag it while you can.
 
-**Latest: Step 5 Preview** (September 15, 2026) - 600B total / 27B active, 1M context, open weights since October 14. Step 4 was skipped entirely. Full write-up in **[Step 5 Preview](Step%205%20Preview/)**.
+**Latest: Step 5** (December 1, 2026) - 600B total / 27B active, 1M context, AA 40. Same architecture as the September preview, materially better; StepFun licence adds deployment conditions. Full write-up in **[Step 5](Step%205/)**.
 
 # Jailbreaking the LLM
 
@@ -57,4 +57,4 @@ Seems to be an input filter for bad words, like anything naughty, but very hit o
 
 ## Model guides
 
-- **[Step 5 Preview](Step%205%20Preview/)** — 600B / 27B active, 1M context; Step 4 was skipped entirely
+- **[Step 5](Step%205/)** — GA Dec 1; 600B / 27B active, 1M context, AA 40 (preview 29); StepFun licence adds deployment conditions
