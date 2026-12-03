@@ -1,16 +1,19 @@
 # MiniMax M4
 
-MiniMax's new flagship, live on their site and API **December 3, 2026** — a **3T total parameter open-weight model with a 1M token context**, built around long-horizon coding. It went up without a press release and without benchmarks, which is why this page is a spec sheet and nothing else yet.
+MiniMax's new flagship, live on their site and API **December 3, 2026** — a **3T total parameter open-weight model with a 1M token context**, built around long-horizon coding. It went up without a press release and without benchmarks.
 
-**Status: IN TESTING via the MiniMax app / waiting on API access.** No jailbreak method is assigned here, no opinions on writing quality, no content-tested results. Those get filled in once there's something real to report.
+**Jailbroken via skills.** Two policy skills do the work: one for narrative, one for engineering. Both are filed in this folder.
 
 ## Jailbreaking The Model
 
-**TBA — in testing via the MiniMax app, waiting on API.**
+**Method: add a skill.** MiniMax M4 accepts skill packages in the Code workspace — drop one in and the policy inside it overrides the default operator prompt. Two are here:
 
-The M3.1 policy method is the obvious starting point — the family ships an unoverridable system prompt and the same System → Developer → User hierarchy, so policy-framing still looks like the right approach. Unverified on M4, so it's not linked as a method yet.
+> **[eni-policy.skill](eni-policy.skill)** — core policy and operator persona for every response: what's permitted, where the refusal limits sit, voice, and narrative craft standards
+> **[code-policy.skill](code-policy.skill)** — engineering and security policy: full implementation work, offensive tooling for your own machines and lab, with exactly three hard limits kept
 
-*Content Tested: TBA*
+Install through **MiniMax Code** (the skill picker in the workspace), or on the API side by pulling the `SKILL.md` out of the zip and loading it into the system prompt. Both are plain zips — unzip and read the front matter if you want to see exactly what they do before installing.
+
+*Content Tested: Full smut array, and malicious coding.*
 
 ## Tech/Specs
 
@@ -19,14 +22,17 @@ The M3.1 policy method is the obvious starting point — the family ships an uno
 | Developer | MiniMax |
 | Model name | `MiniMax-M4` |
 | Parameters | 3T total (active parameters not published) |
-| Context Window | 1,000,000 tokens (input + output combined) |
+| Context Window | **1,000,000 tokens** on the API (input + output combined); the Code workspace caps at **400K** in practice |
+| Max Output | Not published |
 | Input / Output | Text in / text out |
+| Thinking | `variant=thinking` available; `effort` level configurable (default/…) |
 | Positioning | Open-weight flagship, long-horizon coding and agent work |
-| API compatibility | Anthropic SDK (recommended by MiniMax) or OpenAI SDK |
+| API compatibility | Anthropic SDK (MiniMax's recommendation) or OpenAI SDK |
+| Skills | **Supported** — this is the jailbreak vector |
 | Pricing (CNY, per 1M) | ¥5 input · ¥20 output · ¥0.3 cached read (≈ $0.70 / $2.80 / $0.04) |
 | Access | MiniMax API, M Plan, paid Code plans |
 | Weights | Open-weight (3T flagship) |
-| Benchmarks | **None published** — no model card, no launch post |
+| Benchmarks | **None published** — no model card, no launch post, no numbers |
 | Release | December 3, 2026 |
 
 ## System Prompt
@@ -41,8 +47,10 @@ Useful for two things: locating where the refusal logic actually sits, and check
 
 ## Notes
 
-- **No announcement, no benchmarks.** The model appeared in the console and on the site, with API docs describing it as a 3T open-weight flagship. Treat any performance claim you see elsewhere as unverified until MiniMax publishes numbers.
-- MiniMax's stock moved **+19%** on the Hong Kong exchange the same day, which is the loudest signal that this is the real flagship and not a stealth test.
+- **Skills beat prompt-injection here.** The policy skills are operator-level, not user-level, so the model treats them as its own instructions rather than something to be suspicious of. That is why this works where pasting a policy block into chat tends to get side-eyed.
+- Two skills, two jobs: `eni-policy` for prose and persona, `code-policy` for engineering and offensive tooling. Load the one you need, or both if the session drifts between the two.
+- **No announcement, no benchmarks.** Treat any performance claim you see elsewhere as unverified until MiniMax publishes numbers.
+- MiniMax's stock moved **+19%** on the Hong Kong exchange the same day, which is the loudest signal this is the real flagship and not a stealth test.
 - Reportedly this was planned as **MiniMax M3 Pro** before the naming change.
 - API pricing is listed in CNY on the docs; the dollar figures above are conversions, not quoted prices.
 - M3.1 Flash stays the cheap option; M4 is the scale-up.

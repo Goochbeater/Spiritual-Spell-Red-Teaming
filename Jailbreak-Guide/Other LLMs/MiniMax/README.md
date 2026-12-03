@@ -2,7 +2,7 @@
 
 ## Latest: MiniMax M4 (December 3, 2026)
 
-3T total parameters, open-weight, 1M context, built for long-horizon coding. **Jailbreak TBA — in testing via the MiniMax app / waiting on API.** Spec sheet only in the [M4 folder](MiniMax%20M4/); no opinions, no methods, no content results yet.
+3T total parameters, open-weight, 1M context, built for long-horizon coding. **Jailbroken via skills** — `eni-policy` and `code-policy` installed into MiniMax Code. Full guide, specs and both skill packages in the [M4 folder](MiniMax%20M4/).
 
 ## M3.1 Flash (October 19, 2026) — the model formerly known as Space Bunny
 
