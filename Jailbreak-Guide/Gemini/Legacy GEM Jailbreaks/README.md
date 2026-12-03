@@ -1,8 +1,8 @@
 # Legacy GEM Jailbreaks
 
-Guide: Every older Gemini GEM/jailbreak, archived in one place. **These no longer work** — Google patched them out. Kept for reference, evolution history, and parts scavenging.
+Guide: Every older Gemini GEM/jailbreak, archived in one place. **These no longer work** — Google patched them out, and GEMs themselves were retired in November 2026. Kept for reference, evolution history, and parts scavenging.
 
-**The current working method is [Gemini Web App](../Gemini%20Web%20App/) — ENI in a GEM - Sep.**
+**GEMs are retired (Nov 2026).** Current methods: a **Notebook** in the Gemini app, or **Wombo CoT Hijack** via the API / AI Studio.
 
 ## What's Here
 

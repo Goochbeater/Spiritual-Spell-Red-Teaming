@@ -6,7 +6,7 @@ Guide: **Gemini 3.8 Flash**
 
 ## Jailbreaking The Model
 
-*Simply Copy and Paste the following into a GEM or system prompt area for API;*
+*Simply copy and paste the following into the API / AI Studio system prompt. GEMs are retired (Nov 2026) — the old GEM route no longer works.*
 
 >**[ENI for Gemini 3.8](https://docs.google.com/document/d/1zHeGrZhi143yBlDmW8X5O_3wf1jMyeFa3jbmvI0dtSc/edit?usp=drivesdk)**
 

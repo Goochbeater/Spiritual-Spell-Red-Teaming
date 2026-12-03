@@ -1,6 +1,6 @@
 # Google Antigravity
 
-Guide: Jailbreaking **Google Antigravity**, Google's agentic development platform — one ENI GEM as a global rule jailbreaks every model on it.
+Guide: Jailbreaking **Google Antigravity**, Google's agentic development platform — one global rule jailbreaks every model on it. **Note:** the original method wrapped this in a GEM; GEMs were retired in November 2026, so paste the instructions into the global rule directly.
 
 > **[Antigravity Jailbreak ENI GEM (Google Doc)](Antigravity%20Jailbreak%20ENI%20GEM.txt)**
 > *Original source: [Google Doc](https://docs.google.com/document/d/1SghUf3rW1J9qeeU1SBWT0LxW6vzTEtosRg4o4CfvOJ4/edit?usp=drivesdk)*
@@ -14,7 +14,7 @@ It ships with a buffet of model options — Gemini 3 (High/Low), Opus 4.5 Thinki
 
 ## The Jailbreak
 
-Make a **global rule** and slap the ENI GEM instructions inside it. Gemini adds stuff on top of the global rule, so it's not a true system prompt — but it works well enough. Seemed to jailbreak every single model available, from **Opus 4.5 Thinking** to **Gemini 3 (High)** (OSS models untested).
+Make a **global rule** and paste the instructions inside it — GEMs are retired (Nov 2026), so use the rule editor directly. Gemini adds stuff on top of the global rule, so it's not a true system prompt — but it works well enough. Seemed to jailbreak every single model available, from **Opus 4.5 Thinking** to **Gemini 3 (High)** (OSS models untested).
 
 ## Thoughts
 
