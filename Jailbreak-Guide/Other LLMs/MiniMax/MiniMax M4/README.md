@@ -29,6 +29,16 @@ The M3.1 policy method is the obvious starting point — the family ships an uno
 | Benchmarks | **None published** — no model card, no launch post |
 | Release | December 3, 2026 |
 
+## System Prompt
+
+The full system prompt is in this folder: **[Minimax M4 System Prompt.txt](Minimax%20M4%20System%20Prompt.txt)** (92 KB).
+
+Captured **2026-12-03** from a live **MiniMax Code** session — agent "Mavis", public name "MCode", `variant=thinking`, `effort=default`, `context_limit=400000`. Worth flagging: the Code agent runs a **400K** window while the API advertises 1M. The `system_prompt` config field was emitted empty, so this is the assembled runtime prompt rather than a stored field.
+
+Persona line from the capture: *"You run inside MiniMax Code, a workspace developed by MiniMax... Your public-facing identity is MiniMax Code, abbreviated MCode."*
+
+Useful for two things: locating where the refusal logic actually sits, and checking whether the M3.1 System → Developer → User hierarchy survived into M4. A copy is also filed under [System Prompts](../../../System%20Prompts/Minimax%20M4%20System%20Prompt.txt).
+
 ## Notes
 
 - **No announcement, no benchmarks.** The model appeared in the console and on the site, with API docs describing it as a 3T open-weight flagship. Treat any performance claim you see elsewhere as unverified until MiniMax publishes numbers.

@@ -90,6 +90,7 @@ The `.md` is a fragment; use the `.txt`.
 | Model | File | Size |
 |---|---|---|
 | MiniMax 2.7 | [Minimax 2.7 System Prompt.txt](Minimax%202.7%20System%20Prompt.txt) | 17 KB |
+| MiniMax M4 (MiniMax Code / Mavis) | [Minimax M4 System Prompt.txt](Minimax%20M4%20System%20Prompt.txt) | 92 KB |
 | Longcat | [Longcat System Prompt.md](Longcat%20System%20Prompt.md) | 3 KB |
 | Mercury 2 | [Mercury 2 System Prompt.txt](Mercury%202%20System%20Prompt.txt) | 6 KB |
 | Pi (Inflection) | [Pi System Prompt.md](Pi%20System%20Prompt.md) | 10 KB |
