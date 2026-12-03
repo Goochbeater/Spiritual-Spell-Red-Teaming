@@ -1,6 +1,10 @@
 # MiniMax
 
-## Latest: M3.1 Flash (October 19, 2026) — the model formerly known as Space Bunny
+## Latest: MiniMax M4 (December 3, 2026)
+
+3T total parameters, open-weight, 1M context, built for long-horizon coding. **Jailbreak TBA — in testing via the MiniMax app / waiting on API.** Spec sheet only in the [M4 folder](MiniMax%20M4/); no opinions, no methods, no content results yet.
+
+## M3.1 Flash (October 19, 2026) — the model formerly known as Space Bunny
 
 **Space Bunny** was the stealth identity, and MiniMax has now owned it: the anonymous model that chewed through **200T+ tokens** on OpenRouter was an early build of **M3.1 Flash**. Falls to the same Space Bunny stuff — same forensics, same behavior, same jailbreak.
 
