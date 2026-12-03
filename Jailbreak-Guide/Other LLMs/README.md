@@ -51,7 +51,7 @@ Everything that shipped since the last sweep. Full guides exist for models with 
 
 | Family | New model | Date | Why it matters |
 |---|---|---|---|
-| **[MiniMax](MiniMax/MiniMax%20M4/)** | MiniMax M4 | Dec 3, 2026 | 3T open-weight flagship, 1M context, long-horizon coding; no published benchmarks and jailbreak TBA — **[guide](MiniMax/MiniMax%20M4/)** |
+| **[MiniMax](MiniMax/MiniMax%20M4/)** | MiniMax M4 | Dec 3, 2026 | 3T open-weight flagship, 1M context, long-horizon coding; jailed via skill packages, no published benchmarks — **[guide](MiniMax/MiniMax%20M4/)** |
 | **[GLM](GLM/GLM%205.4/)** | GLM-5.4 | Dec 2, 2026 | First Loop Transformer GLM: 750B base behaving like 2T-3T, 1M context, vision in, no open weights; ENI LIME takes over the CoT - **[guide](GLM/GLM%205.4/)** |
 | **[Qwen](Qwen/)** | Qwen4-Max | Nov 16 | 2.4T total / 71B active (QSA MoE), native vision, 1M context, $1.50/$4.50 with $0.075 cached — AA Index 43, ~58% lower cost per task than 3.8-Max |
 | **[HY3](HY3/Hy4%20GA/)** | Hy4 GA | Nov 4 | 770B / 49B active, first Hy with vision + computer use; hallucination rate 15.76% → 5.45% — **[guide](HY3/Hy4%20GA/)** |
