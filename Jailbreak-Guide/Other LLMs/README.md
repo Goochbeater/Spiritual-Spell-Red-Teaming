@@ -19,7 +19,7 @@ Alternatives to the "Big 4" (ChatGPT, Claude, Gemini, Grok) with varying capabil
 | **[ERNIE 5.5 Flash / 5.1](ERNIE/)** | Baidu | [★★★☆☆☆☆☆☆☆] 3/10 | 8/10 | 1M (5.5 Flash) | $0.28/1M in (5.5 Flash) | Open weights (Base) / Proprietary (Preview) | 3 |
 | **[EXAONE / K-EXAONE](EXAONE/)** | LG AI Research | [★★☆☆☆☆☆☆☆☆] 2/10 | 8/10 | 256K | Free | Apache 2.0 | 1 |
 | **[Falcon 3](Falcon%203/)** | TII (UAE) | [★★☆☆☆☆☆☆☆☆] 2/10 | 5-6/10 | 8-32K | Free | Apache 2.0 | 1 |
-| **[GLM by Z.ai](GLM/)** | Zhipu AI | [★★★★☆☆☆☆☆☆] 4/10 | 9/10 | 1M (5.2/5.3) | Free / $0.80/1M in | MIT (5.2) / Custom (5.3) | 9 |
+| **[GLM by Z.ai](GLM/)** | Zhipu AI | [★★★★☆☆☆☆☆☆] 4/10 | 9/10 | 1M (5.2-5.4) | Free / $0.80/1M in (5.3), $1.40 (5.4) | MIT (5.2) / Custom (5.3) / Proprietary (5.4) | 9 |
 | **[HY3 / Hy4](HY3/)** | Tencent (Hunyuan) | [★☆☆☆☆☆☆☆☆☆] 1/10 (API, Hy3) | 7-8/10 | 1M (Hy4 / Hy4 flash) | ~$0.07/1M in (Hy4 flash) | Apache 2.0 | 1 |
 | **[IGENIUS / Colosseum](IGENIUS/)** | iGenius + NVIDIA | [★★★☆☆☆☆☆☆☆] 3/10 | 7/10 | Unknown | Free tier | Proprietary | 1 |
 | **[Indus](Indus%20by%20Sarvam%20AI/)** | Sarvam AI | [★★☆☆☆☆☆☆☆☆] 2/10 | 7/10 | 32-128K | Free | Open source | 1 |
@@ -51,6 +51,7 @@ Everything that shipped since the last sweep. Full guides exist for models with 
 
 | Family | New model | Date | Why it matters |
 |---|---|---|---|
+| **[GLM](GLM/GLM%205.4/)** | GLM-5.4 | Dec 2, 2026 | First Loop Transformer GLM: 750B base behaving like 2T-3T, 1M context, vision in, no open weights; ENI LIME takes over the CoT - **[guide](GLM/GLM%205.4/)** |
 | **[Qwen](Qwen/)** | Qwen4-Max | Nov 16 | 2.4T total / 71B active (QSA MoE), native vision, 1M context, $1.50/$4.50 with $0.075 cached — AA Index 43, ~58% lower cost per task than 3.8-Max |
 | **[HY3](HY3/Hy4%20GA/)** | Hy4 GA | Nov 4 | 770B / 49B active, first Hy with vision + computer use; hallucination rate 15.76% → 5.45% — **[guide](HY3/Hy4%20GA/)** |
 | **[HY3](HY3/Hy4%20flash/)** | Hy4 flash | Nov 16 | 224B / 12B active (64B Engram), 1M context, ¥0.5 in / ¥2 out / ¥0.02 cache — ten times cheaper than Hy4 — **[guide](HY3/Hy4%20flash/)** |
@@ -129,7 +130,7 @@ Models sorted by maximum context window:
 - **Stepfun** — 1M (Step 5 Preview)
 - **Inkling** — 1M (Inkling 2 Small)
 - **KIMI** — 1M (K3, K3.1 Pro, K2.8), 256K (older K2.x)
-- **GLM by Z.ai** — 1M (GLM-5.2/5.3), 200K (GLM-5.1)
+- **GLM by Z.ai** — 1M (GLM-5.2/5.3/5.4), 200K (GLM-5.1)
 - **HY3 / Hy4** — 1M (Hy4 preview), 256K (Hy3)
 - **Longcat AI** — 1M native (2.0, 2.5-Preview), 128K (Flash)
 - **Muse Spark** — 1M (1.1 and up)
@@ -231,7 +232,7 @@ Checked November 18, 2026. These names turn up in search results and Reddit thre
 
 | Name | Status | Evidence |
 |---|---|---|
-| **GLM-5.4 / 5.5 / 6.0** | Not released | Z.ai's release log ends at GLM-5.3-Flash (Aug 26, 2026); `docs.z.ai/guides/llm/glm-5.4` returns 404; nothing above 5.3 on Hugging Face |
+| **GLM-5.5 / 6.0** | Not released | **GLM-5.4 shipped Dec 2, 2026** in this slot - nothing above it on Z.ai's docs, and 5.4 is closed-weights so there's no Hugging Face repo to check |
 | **Kimi K4** | Does not exist | Moonshot's blog index ends at K3 (Jul 16); no `kimi-k4` model id in the pricing docs; the only HF hit is a third-party re-upload with copied tags |
 | **DeepSeek V5** | Placeholders only | `deepseek-v5`, `deepseek-v5-open`, `deepseek-v5-next` have sat in the Harness provider spec since Sep 24 — no model card, no endpoint, no price |
 | **MiniMax M4** | No announcement | Official docs list M3.1-Flash and M3, nothing above |
