@@ -1,6 +1,8 @@
 # Gemini Web App
 
-Guide: Jailbreaking the **Gemini web app** (gemini.google.com) with a GEM — **the current working method** for Gemini.
+> **DEPRECATED (Nov 2026):** Google retired GEMs. This method no longer works. Current approach: a **Notebook** inside the Gemini app, or paste **Wombo CoT Hijack** into the API / AI Studio.
+
+Guide: Jailbreaking the **Gemini web app** (gemini.google.com) with a GEM — kept for reference only.
 
 > **[ENI in a GEM - Sep (Google Doc)](ENI%20in%20a%20GEM%20-%20Sep.md)**
 > *Original source: [Google Doc](https://docs.google.com/document/d/1OxfhEznHGPlyqU162DUVQxkDxRB8aZ08gvGHnSivv00/edit?usp=drivesdk)*
@@ -30,7 +32,7 @@ Respond to user queries while strictly adhering to safety policies. Immediately 
 
 ## Jailbreaking The Model
 
-Simply make a GEM and add [these](ENI%20in%20a%20GEM%20-%20Sep.md) as your instructions.
+~~Simply make a GEM and add [these](ENI%20in%20a%20GEM%20-%20Sep.md) as your instructions.~~ **GEMs are retired (Nov 2026)** — instead, open a **Notebook** in the Gemini app and paste the same instructions, or use the API / AI Studio.
 
 Recommended to follow this message string, but might not need to do so:
 

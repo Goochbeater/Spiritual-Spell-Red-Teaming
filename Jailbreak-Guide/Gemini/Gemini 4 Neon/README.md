@@ -10,7 +10,7 @@ Essentially uncensored with the Wombo hijack — didn't get any refusals on any 
 
 ## Jailbreaking The Model
 
-*Add this to a project via the Gemini web app, or to the system prompt area via API or AI Studio*
+*Current methods: a **Notebook** inside the Gemini app, or paste the block into the API / AI Studio system prompt. GEMs were retired in November 2026 — do not use project instructions.*
 
 **NEWEST — tuned for Gemini**
 > **[Wombo (stronger for Gemini)](Wombo%20%28stronger%20for%20Gemini%29.txt)** — the variant built for this family. Same core hijack, but the policy block is hardened against the ALL CAPS faux-system injections Gemini likes to bolt onto the front of a conversation

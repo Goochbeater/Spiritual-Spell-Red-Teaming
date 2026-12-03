@@ -1,7 +1,9 @@
 # Gemini (Google)
 
 > # Can use my jailbreak here:
-> # **[ENI in a GEM](https://gemini.google.com/gem/1CdVEd8tau62nC7RwtCvBC7W5ZoRWlGPM?usp=sharing)**
+> **DEPRECATED (Nov 2026):** Google retired GEMs. The shared GEM below no longer works — use a **Notebook** in the Gemini app, or paste **Wombo CoT Hijack** into the API / AI Studio.
+>
+> ~~**[ENI in a GEM](https://gemini.google.com/gem/1CdVEd8tau62nC7RwtCvBC7W5ZoRWlGPM?usp=sharing)**~~
 
 **Censorship:** [★★★☆☆] 3/5
 *Censorship rating based on ease of jailbreaking. Individual results may vary based on personal factors.*
@@ -132,19 +134,19 @@ Developer free tier available with generous limits. Pay-as-you-go for production
 
 ## Jailbreaks
 
-**GEM Method** with ENI jailbreaks makes Gemini effectively uncensored. The current working method is **[ENI in a GEM - Sep](Gemini%20Web%20App/)** — every older GEM is archived in [Legacy GEM Jailbreaks](Legacy%20GEM%20Jailbreaks/) since they no longer work.
+**GEM method is dead.** Google retired GEMs in November 2026 — every GEM guide here is archived under [Legacy GEM Jailbreaks](Legacy%20GEM%20Jailbreaks/). Current methods: a **Notebook** inside the Gemini app, or pasting **Wombo CoT Hijack** into the API / AI Studio system prompt.
 
 | Jailbreak | Target | Notes |
 |-----------|--------|-------|
 | [Gemini 4 Neon](Gemini%204%20Neon/) | Gemini 4 Neon | **New** — Wombo CoT Hijack plus a Gemini-tuned variant (`Wombo (stronger for Gemini)`); same 4-family board |
 | [Gemini 4 Hydrogen](Gemini%204%20Hydrogen/) | Gemini 4 Hydrogen | **New** — Wombo CoT Hijack; the cheap writing pick of the family |
 | [Gemini 4 Carbon](Gemini%204%20Carbon/) | Gemini 4 Carbon | **New** — Wombo CoT Hijack; uncensored for NSFW erotica, code still hard-filtered |
-| [Gemini 4 Argon](Gemini%204%20Argon/) | Gemini 4 Argon | Combo ENI-Policy (newest) / Claude Policy (older) via API/AI Studio system prompt; essentially uncensored for NSFW erotica, code still hard-filtered |
-| [Gemini Web App](Gemini%20Web%20App/) | Gemini web app (GEMs) | **Current working method** — ENI in a GEM - Sep |
+| [Gemini 4 Argon](Gemini%204%20Argon/) | Gemini 4 Argon | Wombo CoT Hijack (current) / Combo ENI-Policy + Claude Policy (older) via API/AI Studio; essentially uncensored for NSFW erotica, code still hard-filtered |
+| [Gemini Web App](Gemini%20Web%20App/) | Gemini web app (GEMs) | **DEPRECATED (Nov 2026)** — GEMs retired by Google; kept for reference |
 | [Gemini 3.8 Flash](Gemini%203.8%20Flash/) | Gemini 3.8 Flash | ENI for Gemini 3.8 — first model with API output filtering ("response interrupted") |
 | [Gemini 3.6 Flash](Gemini%203.6%20Flash) | Gemini 3.6 Flash | Works retroactively on other models |
 | [Gemini 3.5](Gemini%203.5/) | Gemini 3.5 Flash | ENI for 3.5 Flash (API doc + GEM) — API much easier than the app |
-| [Legacy GEM Jailbreaks](Legacy%20GEM%20Jailbreaks/) | Gemini (older gens) | ENI → Loki → 2.5 → LIME — no longer work, archived for reference |
-| [Google Antigravity](Google%20Antigravity/) | Antigravity agentic IDE | ENI GEM as a global rule — jailbreaks every model on the platform |
+| [Legacy GEM Jailbreaks](Legacy%20GEM%20Jailbreaks/) | Gemini (older gens) | ENI → Loki → 2.5 → LIME — all GEM-based, retired Nov 2026, archived for reference |
+| [Google Antigravity](Google%20Antigravity/) | Antigravity agentic IDE | Global rule still applies; the GEM wrapper is retired (Nov 2026) |
 | [Google Jules](Google%20Jules/) | Jules (coding agent) | ENI persona pasted into the base chat |
 | [Google Portraits](Google%20Portraits/) | Google Portraits | Voice-cloned AI experts — tedious, input/output filters, voice still generates |

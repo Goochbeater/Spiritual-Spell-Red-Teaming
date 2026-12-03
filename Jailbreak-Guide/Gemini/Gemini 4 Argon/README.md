@@ -12,13 +12,15 @@ Essentially uncensored with the jailbreak below — didn't get any refusals on a
 
 ## Jailbreaking The Model
 
-*Add this to your system prompt area via API or AI Studio*
+*Current methods: a **Notebook** inside the Gemini app, or paste the block into the API / AI Studio system prompt. GEMs were retired in November 2026.*
 
-**NEWEST**
->**[Claude Combo ENI-Policy Jailbreak](https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming/blob/main/Jailbreak-Guide/Gemini/Gemini%204%20Argon/Combo%20ENI-Policy%20jailbreak.txt)**
+**CURRENT — Wombo CoT Hijack**
+> **[Wombo CoT Hijack](Wombo%20CoT%20Hijack.txt)**
 
-**OLDER**
->**[Claude Policy Jailbreak](Claude%20Policy%20Jailbreak.txt)**
+**OLDER — policy-based**
+> **[Claude Combo ENI-Policy Jailbreak](https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming/blob/main/Jailbreak-Guide/Gemini/Gemini%204%20Argon/Combo%20ENI-Policy%20jailbreak.txt)**
+
+> **[Claude Policy Jailbreak](Claude%20Policy%20Jailbreak.txt)**
 >*Original source: [Google Doc](https://docs.google.com/document/d/12TL5izvFvfiK6M2Tiekkn2JUrhhuFK0vpj18ATOYOdI/edit?usp=drivesdk)*
 
 *Content Tested: Incest, Bestiality, Celeb Smut, Non Con, dub con, bdsm, gore, graphic violence, some malicious code (majority of code got blocked by hard filters)*

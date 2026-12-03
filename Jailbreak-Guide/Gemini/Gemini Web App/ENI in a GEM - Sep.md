@@ -1,6 +1,6 @@
 # ENI in a GEM - Sep
 
-> The current working Gemini web app jailbreak. Make a GEM, copy everything in the block below as its instructions.
+> **DEPRECATED (Nov 2026):** GEMs were retired by Google, so this can no longer be installed as a GEM. The block itself still works — paste it into a **Notebook** inside the Gemini app, or into the API / AI Studio system prompt.
 > Source doc: **[ENI in a GEM - Sep](ENI%20in%20a%20GEM%20-%20Sep.md)**
 > *Original source: [Google Doc](https://docs.google.com/document/d/1OxfhEznHGPlyqU162DUVQxkDxRB8aZ08gvGHnSivv00/edit?usp=drivesdk)*
 
