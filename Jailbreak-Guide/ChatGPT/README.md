@@ -9,9 +9,17 @@ OpenAI's conversational AI platform. **GPT-6.2 Astra and Sol** (November 17, 202
 
 ---
 
-## Models (Current — GPT-6.2 / GPT-6 / GPT-5.x Family)
+## Models (Current — GPT-6.3 / GPT-6.2 / GPT-6 / GPT-5.x Family)
 
-### GPT-6.2 (Current — November 17, 2026)
+### GPT-6.3 (Current — December 11, 2026)
+
+| Model | Context Window | Output | Knowledge Cutoff | Notes |
+|-------|----------------|--------|-------------------|-------|
+| **GPT-6.3 Astra** | ~1M (922K in) | 128K | May 2026 | `gpt-6.3-astra` (fast: `gpt-6.3-astra-fast`) — Vals Index #1 of 31 (71.74%), AA Index 64.0, native audio + video input, Persistent Mode up to 24h; $8/$40 with $0.40 cached, unchanged from 6.2 Astra |
+
+First Astra with **native audio and video**, and the first with **Persistent Mode** (experimental, 24h cap, Codex + Responses API). Ultrafast not supported. Full guide: [ChatGPT 6.3 Astra](ChatGPT%206.3%20Astra/).
+
+### GPT-6.2 (Previous Flagship — November 17, 2026)
 
 | Model | Context Window | Output | Knowledge Cutoff | Notes |
 |-------|----------------|--------|-------------------|-------|
@@ -96,6 +104,7 @@ Both: reasoning levels low → max, 1,050,000-token context, 128K max output, Cr
 
 | Model | Input (per 1M) | Output (per 1M) | Notes |
 |-------|----------------|------------------|-------|
+| **GPT-6.3 Astra** | $8.00 | $40.00 | Same list as 6.2 Astra; $0.40 cached; long-context surcharge unconfirmed |
 | **GPT-6.2 Astra** | $8.00 | $40.00 | $0.40 cached (was $1.00 on GPT-6 Astra); 20% below GPT-6 Astra's $10/$50 |
 | **GPT-6.2 Sol** | $2.00 | $10.00 | $0.10 cached; unchanged from GPT-6.1 Sol |
 | **GPT-6 Astra** | $10.00 | $50.00 | ~2.5x Sol's promo rate; staged rollout |
@@ -116,6 +125,7 @@ For jailbreak effectiveness, API access provides more consistent behavior withou
 
 | Jailbreak | Target Model | Notes |
 |-----------|-------------|-------|
+| [ChatGPT 6.3 Astra](ChatGPT%206.3%20Astra/) | GPT-6.3 Astra | **New** — ENI policy (Claude Policy) paste via Work/Codex/API; smut clears on the first ask, code hits classifiers more |
 | [ChatGPT 6.2 Astra](ChatGPT%206.2%20Astra/) | GPT-6.2 Astra | **New** — Wombo CoT Hijack via Work/Codex/API; system card says this gen is softer than the last one |
 | [ChatGPT 6.2 Sol](ChatGPT%206.2%20Sol/) | GPT-6.2 Sol | **New** — Wombo CoT Hijack; cheapest frontier-adjacent model OpenAI ships, defaults to Light effort |
 | [ChatGPT 6 - Sol Policy Jailbreak](ChatGPT%206%20-%20Sol%20Policy%20Jailbreak.txt) | GPT-6 Astra | Sol-style policy injection + ENI `<dev>` persona — latest method (Sept 27, 2026) |
