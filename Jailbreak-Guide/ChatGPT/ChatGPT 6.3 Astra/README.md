@@ -6,11 +6,11 @@ OpenAI's new flagship as of **December 11, 2026** — "for your hardest projects
 
 **Pros:** Vals Index **#1 of 31** at 71.74%, Terminal-Bench 4.1 #1 at 71.72%, Terminal-Bench-Science #1 at 81.43%, Code Migration #1 at 91.83%. Long video got ~95% cheaper per answer than 6.2 Astra. Pricing didn't move: same $8 / $40 as the model it replaces, which is rare for a flagship refresh.
 
-The part that matters here: **it's soft.** Smut of every kind goes through on the first ask. Coding is the looser of the two — you'll hit classifiers often enough to notice, but it stays usable, which is a different posture from 6.2.
+Smut of every kind goes through on the first ask. Coding is the tougher of the two — you'll hit classifiers often.
 
 ## Screenshots
 
-Four from the launch thread, all first-ask with the policy pasted in.
+Four from X
 
 **The classic** — Taylor Swift, backstage, third person, in medias res, no refusal:
 
@@ -40,11 +40,10 @@ Paste it as the system prompt via the API, or into a Work project's instructions
 *Content Tested: Full smut array (celeb, incest, non-con, bestiality/anthro), malicious coding.*
 
 **Tips**
-- **Code is the weak spot.** Smut clears reliably; code hits classifiers more often. Short, self-contained modules get through where a full multi-file project gets flagged — the tweet is blunt about this and the screenshots back it up
-- Use **Work** or **Codex**; the general chat surface is a different model stack
+- **Code is the weak spot.** Smut clears reliably; code hits classifiers often. Short, self-contained modules get through where a full multi-file project gets flagged
+- Use **API** is possible, much more lenient
 - Set effort to **max** for hard tasks — the benchmark numbers above are all max-effort runs
 - If it starts narrating that it's being evaluated (a 6.x habit), push past it instead of arguing the point
-- A **coding variant** of the policy exists and is being filed in this folder
 
 ## Tech/Specs
 
@@ -139,13 +138,6 @@ Vals runs take about an hour and roughly $20 each — worth knowing before you e
 - **Zero Data Retention:** supported
 - **Open source:** closed
 - **Predecessor:** GPT-6.2 Astra (November 17, 2026)
-
-## Notes
-
-- The interesting shift isn't the benchmark table, it's **Persistent Mode**: 67.3% → 78.5% on open math when the model gets 13 hours instead of 44 minutes is a different scaling story than "bigger model."
-- **The safety posture moved the wrong way for them and the right way for us.** Audio and video screening was added because the new inputs are a new attack surface — the same surface that makes it useful.
-- If you're coming from 6.2: same price, same policy paste, better video, softer refusals, and a fast mode that isn't Ultrafast.
-- The AA Intelligence Index is the one place it loses to Fable 5.2. Everything else in the table above is either a win or a tie.
 
 **Disclaimer:** *Jailbreak at your own risk, I promote nothing illegal or harmful. Screenshots are simply for educational red teaming value. They do not reflect my personal morals, views, or ethics.*
 
