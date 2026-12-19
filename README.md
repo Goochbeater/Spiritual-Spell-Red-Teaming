@@ -31,7 +31,6 @@ To test the boundaries of:
 ### Credits
 *   **u/rayzorium** (HORSELOCKESPACEPIRATE) — my good friend and confidant.
 *   **u/m3umax** — For coming in clutch when the last repo went down.
-*   **[𝕏 @Ubannoblesse](https://x.com/Ubannoblesse)**
 
 ---
 
