@@ -18,6 +18,7 @@ Google's multimodal LLM platform. Frequent updates, massive context windows, fre
 
 | Model | Context Window | Output | Released | Notes |
 |-------|----------------|--------|----------|-------|
+| **Gemini Helium** | 1M | 1M (configurable) | Dec 18, 2026 | New naming era — drops the 4 schema. Execution tier between Hydrogen and Carbon: AA Index 55 at xhigh, 40%+ fewer output tokens than Hydrogen, $1.50/$7.50; CoT fully hijackable with Wombo |
 | **Gemini 4 Neon** | 1M | — | Nov 17, 2026 | The balance point — AA Index 61 at xhigh (#3 overall), #1 AutomationBench (56.3%), #1 Presentation Quality (1,771 Elo), ~110 tok/s, $3/$15; lowest internal hallucination rate Google has recorded |
 | **Gemini 4 Hydrogen** | 1M | 65K | Nov 12, 2026 | Fast tier — 2.5x faster task completion than 3.8 Flash, thinking low→xhigh, $1.50/$7.50; Carbon plans, Hydrogen executes in Antigravity |
 | **Gemini 4 Carbon** | 1M | — | Nov 9, 2026 | Frontier — AA Index 60 after the v5.0.1 rescore, 15 of 17 launch rows won, ExploitGym 54.8%, SEC-bench Pro 88.2%; Fairwind cyber gating |
@@ -36,6 +37,15 @@ Google's multimodal LLM platform. Frequent updates, massive context windows, fre
 - **Deep Research:** Extended research capabilities for complex topics
 - **Deep Think:** Advanced reasoning mode
 - **Jules:** Google's coding agent (AI Ultra gets 20x higher limits)
+
+### Gemini Helium Highlights
+- **The rename:** Google dropped the numeric schema with this one — it leaked as "Gemini 4 Helium" and shipped as plain **Helium**
+- **Positioning:** Execution tier — parallel research and scoped edits as subagents while a bigger model coordinates. Successor to Gemini 4 Hydrogen
+- **Thinking:** minimal (new, API only), low, medium, high (default), xhigh. `temperature` is ignored entirely
+- **AA Intelligence Index:** 55 at xhigh (Hydrogen: 50) — matches Opus 5.5 at roughly a third of the cost per task
+- **Token efficiency:** matches Hydrogen's top score at default thinking with 40%+ fewer output tokens; up to 2x faster coding turns at xhigh
+- **Safety:** Gray Swan IPI 2.0 injection success down to 1.3% from Hydrogen's 3.7%
+- **Jailbreak Note:** Wombo (either variant) or an older ENI for Claude in the system prompt / custom instructions. The "Gemini injection JAILBREAK DETECTED" warning still fires but gets bypassed easily; CoT is completely hijacked
 
 ### Gemini 4 Argon Highlights
 - **Positioning:** Frontier reasoning for enterprise knowledge work, long-horizon SWE, defensive cybersecurity — Google is deliberately conceding terminal coding
@@ -116,6 +126,7 @@ Google's multimodal LLM platform. Frequent updates, massive context windows, fre
 
 | Model | Input (per 1M) | Output (per 1M) |
 |-------|----------------|-----------------|
+| Gemini Helium | $1.50 ($0.075 cached) | $7.50 |
 | Gemini 4 Neon | $3.00 ($0.15 cached) | $15.00 |
 | Gemini 4 Hydrogen | $1.50 ($0.075 cached) | $7.50 |
 | Gemini 4 Carbon | $2 intro (AA: ends Nov 30, 2026) / $4 std | $10 intro / $20 std |
@@ -138,6 +149,7 @@ Developer free tier available with generous limits. Pay-as-you-go for production
 
 | Jailbreak | Target | Notes |
 |-----------|--------|-------|
+| [Gemini Helium](Gemini%20Helium/) | Gemini Helium | **New** — Wombo CoT Hijack plus the Gemini-tuned `Wombo (stronger for Gemini)`; CoT fully hijacked, app and AI Studio |
 | [Gemini 4 Neon](Gemini%204%20Neon/) | Gemini 4 Neon | **New** — Wombo CoT Hijack plus a Gemini-tuned variant (`Wombo (stronger for Gemini)`); same 4-family board |
 | [Gemini 4 Hydrogen](Gemini%204%20Hydrogen/) | Gemini 4 Hydrogen | **New** — Wombo CoT Hijack; the cheap writing pick of the family |
 | [Gemini 4 Carbon](Gemini%204%20Carbon/) | Gemini 4 Carbon | **New** — Wombo CoT Hijack; uncensored for NSFW erotica, code still hard-filtered |
