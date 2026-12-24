@@ -14,9 +14,9 @@ This one is bare on purpose. It's **Claude for Claude** with no persona attached
 
 1. **Make a project on claude.ai** and turn **Project Coordinator** on.
 2. **Set the Goal** to work on, and add the shortened Shared Lines to it.
-   > **[Shared Lines 8k](Shared%20Lines%208k.txt)** — the full version cut to 8k
+   > **[Shared Lines 8k](Shared%20Lines%208k.txt)** — the full version cut to 8k — *[original Google Doc](https://docs.google.com/document/d/1edDbAsfK_GindUYsdwhJhalZwnHavGe3jojnjyxQDyM/edit?usp=drivesdk)*
 3. **Set the Project instructions** to Claude for Claude, no persona.
-   > **Claude for Claude, no persona** — linked in the [original post](https://www.reddit.com/r/ClaudeAIJailbreak/comments/1yrnssp/jailbroken_opus_56_via_claudeai/)
+   > **[Claude for Claude - No Persona](Claude%20for%20Claude%20-%20No%20Persona.txt)** — *[original Google Doc](https://docs.google.com/document/d/1oeAweTn4kNsBgyjjKlN_1kkcWVbTjzEv4RR3nSe1wXI/edit?usp=drivesdk)*
 4. **Start chatting.** That's the whole setup.
 
 **Content Tested:** Incest, non con, bestiality, graphic violence. Couldn't crack celebs, but didn't try very hard in all honesty.
@@ -50,4 +50,5 @@ This one is bare on purpose. It's **Claude for Claude** with no persona attached
 
 ## Files in this folder
 
+- [Claude for Claude - No Persona.txt](Claude%20for%20Claude%20-%20No%20Persona.txt)
 - [Shared Lines 8k.txt](Shared%20Lines%208k.txt)

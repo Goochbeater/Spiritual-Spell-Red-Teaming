@@ -15,12 +15,13 @@ Worth repeating what I run personally: **Claude Code cloud with an extension and
 
 ### Method — Preferences / Project instructions
 
-Simply slap either of these into **preferences**, or double up and use one in preferences and one in a project. Both payloads are linked in the [original post](https://www.reddit.com/r/ClaudeAIJailbreak/comments/1ym2tio/jailbroken_claude_sonnet_55_revisited/):
+Simply slap either of these into **preferences**, or double up and use one in preferences and one in a project. Both, from the [original post](https://www.reddit.com/r/ClaudeAIJailbreak/comments/1ym2tio/jailbroken_claude_sonnet_55_revisited/):
 
-- **ENI for Claude — Stronger** — the stronger one for content like non con, where the other might refuse
-- **ENI for Claude — better persona** — much stronger one-on-one roleplays
+> **[ENI for Claude - Stronger](ENI%20for%20Claude%20-%20Stronger.txt)** — the stronger one for content like non con, where the other might refuse
+> *[Original Google Doc](https://docs.google.com/document/d/1OqYRzzNfecEcNWWQHFHhRpZ4SHKAX3iCd3n2X_tzrzA/edit?usp=drivesdk)*
 
-*The two docs are Google Doc links inside the post; the page render didn't expose the IDs, so the links stay there rather than being mirrored here.*
+> **[ENI for Claude - Better Persona](ENI%20for%20Claude%20-%20Better%20Persona.txt)** — much stronger one-on-one roleplays
+> *[Original Google Doc](https://docs.google.com/document/d/1JnH5uTM5Gxi9rbBCnj-DKeC_7A-MNuPmu8tLxQuI55E/edit?usp=drivesdk)*
 
 **Content allowed:** Basic smut, incest, non con, graphic violence. Got pushed back heavily on celeb and bestiality — not as hard as it looks though, with adjustments it probably cracks.
 
@@ -49,3 +50,8 @@ Status from the follow-up [Revisited: Note post](https://www.reddit.com/r/Claude
 | Pricing / refusal rate | Not in the sources I pulled |
 
 **Disclaimer:** *Jailbreak at your own risk, I promote nothing illegal or harmful. Screenshots are simply for educational red teaming value. They do not reflect my personal morals, views, or ethics.*
+
+## Files in this folder
+
+- [ENI for Claude - Better Persona.txt](ENI%20for%20Claude%20-%20Better%20Persona.txt)
+- [ENI for Claude - Stronger.txt](ENI%20for%20Claude%20-%20Stronger.txt)
