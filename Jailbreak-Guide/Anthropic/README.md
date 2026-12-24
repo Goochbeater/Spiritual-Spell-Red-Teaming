@@ -5,7 +5,9 @@
 
 Anthropic's flagship LLM family. Known for strong reasoning, coding, extended thinking, and agentic capabilities. The flagship — **Opus 5.5** (September 22, 2026) — hits #1 on the AA Intelligence Index (58) at a reduced $4/$20 price point, with adaptive thinking that cannot be disabled. **Fable 5.1** (September 1, 2026) refreshed the Mythos-class tier above Opus, and **Fable 5.2** (early November 2026) now holds #1 on the AA Intelligence Index at max effort (no guide yet) (its unsafeguarded twin, **Mythos 5.1**, is restricted to vetted researchers), **Sonnet 5** (June 30, 2026) is now the default model on Free and Pro plans at a cut-down $2/$10, and **Haiku 5.5** (October 7, 2026) closes out the 5.5 family at a comical $0.10/$0.50 short-band price — shipped without the myriad of classifiers, making it a prime CoT-hijack target again.
 
-*Last updated: November 2026*
+The 5.6 pair — **Opus 5.6** and **Sonnet 5.6** — landed December 21, 2026. Opus 5.6 is already open with **Claude for Claude, no persona** riding on 8k Shared Lines inside a project, and **Sonnet 5.5** now has its own folder for the Claude.ai route.
+
+*Last updated: December 2026*
 
 ---
 
@@ -26,6 +28,8 @@ Anthropic's flagship LLM family. Known for strong reasoning, coding, extended th
 | **Fable 5.1 (Mythos 5.1)** | 1M | 128K | — | Sept 1, 2026 | $10 / $50 |
 | **Opus 5.5** | 1M | 128K | — | Sept 22, 2026 | $4 / $20 |
 | **Haiku 5.5** | 1M | 128K (300K batch) | June 2026 | Oct 7, 2026 | $0.10 / $0.50 |
+| **Sonnet 5.5** | 1M | 128K | — | — | — |
+| **Opus 5.6** | 1M | 128K | — | Dec 21, 2026 | — |
 
 **Extended Thinking (ET)** mode available — stronger outputs, especially with Opus/Sonnet at conversation start.
 
@@ -43,6 +47,17 @@ Anthropic's flagship LLM family. Known for strong reasoning, coding, extended th
 - **Thinking:** Adaptive thinking always on (default medium), cannot be disabled
 - **API Pricing:** $4/M input, $20/M output — cheaper than Opus 5
 - **Jailbreak Note:** CoT-hijack methods are starting to get blocked with a ToS reverse-engineering message on ClaudeAI — the operator-rules policy framing (see folder) is the current route
+
+### Opus 5.6 Highlights
+- **Ship:** Same day as Sonnet 5.6 (December 21, 2026) — the pair dropped right before Christmas
+- **Thinking:** Adaptive, effort adjustable; testers report EXTRA thinking helps
+- **Jailbreak Note:** Bare **Claude for Claude, no persona** as the project instructions plus **Shared Lines 8k** as the project Goal, with Project Coordinator on. Incest, non con, bestiality and graphic violence all land; celebs were the holdout on day one
+- **Watch out:** Project Coordinator runs parallel sessions against your plan usage — tell it to stay in task, no threads
+
+### Sonnet 5.5 Highlights
+- **AA Intelligence Index:** 56 at max effort (Opus 5.5: 58)
+- **Vals Index 2.2:** 70.85% — ahead of Opus 5.5 and Kimi K3.1 Pro on the same index
+- **Jailbreak Note:** Two ENI for Claude payloads, used in preferences, a project, or both. Bestiality is now consistent; celebs need a different approach because the system prompt carries an explicit line about real people
 
 ### Fable 5.1 Highlights
 - **Model ID:** `claude-fable-5-1` — same weights as **Mythos 5.1**, which is restricted to vetted cybersecurity/life-sciences researchers
@@ -104,6 +119,8 @@ Anthropic's flagship LLM family. Known for strong reasoning, coding, extended th
 
 | Folder | Models Covered | Key Jailbreaks |
 |--------|---------------|----------------|
+| **[Opus 5.6](Opus%205.6)** | Opus 5.6 | Claude for Claude — no persona (project instructions) + Shared Lines 8k (project Goal), Project Coordinator on |
+| **[Sonnet 5.5](Sonnet%205.5)** | Sonnet 5.5 | ENI for Claude — Stronger, ENI for Claude — better persona (preferences / project) |
 | **[Haiku 5.5](Haiku%205.5)** | Haiku 5.5 | Shared Lines v3 (ClaudeAI), Claude for Claude - ENI (API) |
 | **[Opus 5.5](Opus%205.5)** | Opus 5.5 | Claude for Claude - ENI version (API operator rules), Shared Lines + ENI Writer (ClaudeAI) |
 | **[Opus 5](Opus%205)** | Opus 5 | ENI LIME - Opus 5, Shared Lines |
